@@ -32,6 +32,7 @@ Skills are folders of instructions that teach Claude how to do a task your way, 
 - [anthropics/skills](https://github.com/anthropics/skills) - Anthropic's official skills, including Word, Excel, PowerPoint and PDF skills. The best place to see how a skill is built.
 - [office-claude-skills](https://github.com/Tonymathewz/office-claude-skills) - Approve-first skills for admins and dispatchers: email-to-approval queue, closure-notice-to-route mapper, monthly summary reports.
 - [awesome-claude-skills](https://github.com/ComposioHQ/awesome-claude-skills) - A large community list of Claude skills and tools.
+- [FairValid email-verification skill](https://github.com/moonlitnayeem/fairvalid-ai/blob/main/skills/email-verification/SKILL.md) - Guides an assistant through checking your supplied email list and explaining uncertain results; requires a FairValid account with limited free credits.
 
 ## Documents, PDFs and scans
 
